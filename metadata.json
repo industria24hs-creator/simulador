@@ -1,0 +1,5 @@
+{
+  "name": "Smart Booth Simulator",
+  "description": "An interactive trade show booth builder allowing users to drag-and-drop structural modules and generate photorealistic previews using Google GenAI.",
+  "requestFramePermissions": []
+}
